@@ -1,14 +1,14 @@
 package com.cakecandy.service;
 
 import java.util.List;
-import java.util.Optional;
 
-import com.cakecandy.entity.User;
+import com.cakecandy.dto.user.UserRequestDto;
+import com.cakecandy.dto.user.UserResponseDto;
 
 public interface UserService {
-  List<User> getAllUsers();
-  Optional<User> getUserById(Long id);
-  User createUser(User role);
-  User updateUser(Long id, User role);
+  UserResponseDto createUser(UserRequestDto requestDto);
+  UserResponseDto getUserById(Long id);
+  List<UserResponseDto> getAllUsers();
+  UserResponseDto updateUser(Long id, UserRequestDto requestDto);
   void deleteUser(Long id);
 }

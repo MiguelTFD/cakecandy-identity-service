@@ -1,14 +1,14 @@
 package com.cakecandy.service;
 
-import java.util.List;
-import java.util.Optional;
+import com.cakecandy.dto.role.RoleRequestDto;
+import com.cakecandy.dto.role.RoleResponseDto;
 
-import com.cakecandy.entity.Role;
+import java.util.List;
 
 public interface RoleService {
-  List<Role> getAllRoles();
-  Optional<Role> getRoleById(Long id);
-  Role createRole(Role role);
-  Role updateRole(Long id, Role role);
+  RoleResponseDto createRole(RoleRequestDto requestDto);
+  RoleResponseDto getRoleById(Long id);
+  List<RoleResponseDto> getAllRoles();
+  RoleResponseDto updateRole(Long id, RoleRequestDto requestDto);
   void deleteRole(Long id);
 }
